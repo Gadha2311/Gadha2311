@@ -37,7 +37,7 @@ const gadha = {
 
 - 📈 Improved frontend render performance by **20%** through targeted component optimization
 - 🌍 Active contributor to **Frappe Insights** and **Frappe Books**
-- 🛒 Built **NEPOS**, a real-time point-of-sale system on ERPNext
+- 🛒 Built **NEUPOS**, a real-time point-of-sale system on ERPNext
 - 🎓 B.Tech in Computer Science · MERN Stack training at Brototype
 
 ---
