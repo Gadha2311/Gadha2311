@@ -11,6 +11,13 @@
   <img src="https://komarev.com/ghpvc/?username=Gadha2311&label=Profile%20Views&color=4FC08D&style=flat-square" alt="Profile views" />
 </div>
 
+<div align="center">
+  <br />
+  <b>💼 Developer at <a href="https://wahni.io">Wahni IT Solutions</a></b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>🛠️ Contributor to <a href="https://github.com/frappe/books">Frappe Books</a></b>
+</div>
+
 ---
 
 ## 👩‍💻 About Me
@@ -37,7 +44,7 @@ const gadha = {
 
 - 📈 Improved frontend render performance by **20%** through targeted component optimization
 - 🌍 Active contributor to **Frappe Insights** and **Frappe Books**
-- 🛒 Built **NEUPOS**, a real-time point-of-sale system on ERPNext
+- 🛒 Built **NEPOS**, a real-time point-of-sale system on ERPNext
 - 🎓 B.Tech in Computer Science · MERN Stack training at Brototype
 
 ---
