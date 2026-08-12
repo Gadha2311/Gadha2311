@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4FC08D&center=true&vCenter=true&width=600&lines=Vue.js+%7C+TypeScript+%7C+Frappe+Framework;Open-source+contributor+at+Frappe;Building+things+that+ship+%F0%9F%9A%80" alt="Typing SVG" />
   <br /><br />
   <a href="mailto:gadhavenu2311@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/gadha-venu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/gadha-venu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Gadha2311"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://drive.google.com/file/d/175FkYFC3Qx-wcA02UFLCOqcusLRDzbox/view?usp=sharing"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
   <br />
@@ -22,23 +22,9 @@
 
 ## 👩‍💻 About Me
 
-```typescript
-const gadha = {
-  role: "Software Developer @ Wahni IT Solutions",
-  location: "Ernakulam, Kerala 🇮🇳",
-  stack: ["Vue.js", "TypeScript", "Frappe Framework", "ERPNext"],
-  openSource: ["frappe/insights", "frappe/books"],
-  currentFocus: "System design, testing & cloud infrastructure",
-  funFact: "I ship features in tools used by thousands 🌍"
-};
-```
+I'm a full-stack developer based in Ernakulam, Kerala, currently building web applications at **Wahni IT Solutions** with Vue.js, TypeScript and the Frappe Framework. Most of my work sits where the frontend meets business logic — customizing ERPNext and Frappe modules to fit real workflows, designing and integrating secure REST APIs, and squeezing better performance out of Vue components.
 
-**🚀 What I do**
-
-- Build responsive applications with Vue.js and TypeScript
-- Customize ERPNext and Frappe modules to fit business workflows
-- Design and integrate secure RESTful APIs and authentication flows
-- Optimize frontend rendering and component performance
+Outside of client work I contribute to Frappe's open-source projects, **Insights** and **Books**, where I've worked on analytics dashboards, reporting interfaces and frontend optimization. Right now I'm deepening my knowledge of system design, testing and cloud infrastructure.
 
 **⚡ Highlights**
 
@@ -101,7 +87,8 @@ A full-featured POS application built for real-time sales processing and retail 
 <div align="center">
   <h3>💬 Let's build something together</h3>
   <p><b>Open to full-stack roles and open-source collaboration</b></p>
-  <a href="mailto:gadhavenu2311@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-4FC08D?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
+  <p><b>Reach me on</b></p>
+  <a href="https://www.linkedin.com/in/gadha-venu/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" alt="LinkedIn" /></a>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:4FC08D&height=120&section=footer" />
