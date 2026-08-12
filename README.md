@@ -91,17 +91,6 @@ A full-featured POS application built for real-time sales processing and retail 
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gadha2311&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gadha2311&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-  <br /><br />
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gadha2311&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</div>
-
----
-
 <div align="center">
   <h3>💬 Let's build something together</h3>
   <p><b>Open to full-stack roles and open-source collaboration</b></p>
