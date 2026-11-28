@@ -92,7 +92,7 @@ Outside of client work I contribute to Frappe's open-source projects, **Insights
 
 ## 🚀 Featured Projects
 
-### 🛒 NEPOS — Point of Sale System
+### 🛒 NEUPOS — Point of Sale System
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
